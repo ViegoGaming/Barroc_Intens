@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Barroc_Intens (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Barroc_Intens (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
