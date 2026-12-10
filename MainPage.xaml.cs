@@ -17,5 +17,10 @@ namespace Barroc_Intens
 
             // TODO: Add your initialization logic here.
         }
+
+        private void LogIn_Click(object sender, Microsoft.UI.Xaml.RoutedEventArgs e)
+        {
+
+        }
     }
 }

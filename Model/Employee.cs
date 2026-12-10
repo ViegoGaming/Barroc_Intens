@@ -9,6 +9,9 @@ namespace Barroc_Intens.Model
     {
         public int Id { get; set; }
 
+        [Required(ErrorMessage = "Please enter the person's email")]
+        public string Email { get; set; }
+
         [Required(ErrorMessage = "Please enter the person's name")]
         public string Name { get; set; }
 

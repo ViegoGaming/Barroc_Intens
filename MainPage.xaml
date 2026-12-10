@@ -30,15 +30,15 @@
                 <StackPanel Spacing="20" Width="auto">
                     <TextBlock FontWeight="SemiBold" FontSize="30" Foreground="Black" Text="Inloggen"/>
                     <StackPanel Spacing="5">
-                        <TextBlock Text="E-mailadres" FontWeight="SemiBold" FontSize="15" Foreground="Black"/>
-                        <TextBox BorderBrush="Gray" BorderThickness="2"/>
+                        <TextBlock Text="Email" FontWeight="SemiBold" FontSize="15" Foreground="Black"/>
+                        <TextBox BorderBrush="Gray" BorderThickness="2" x:Name="EmailTextBox"/>
                     </StackPanel>
                     <StackPanel Spacing="5">
-                        <TextBlock Text="Wachtwoord" FontWeight="SemiBold" FontSize="15" Foreground="Black"/>
-                        <TextBox BorderBrush="Gray" BorderThickness="2"/>
+                        <TextBlock Text="Password" FontWeight="SemiBold" FontSize="15" Foreground="Black"/>
+                        <TextBox BorderBrush="Gray" BorderThickness="2" x:Name="PasswordTextBox"/>
                     </StackPanel>
                     <Grid>
-                        <Button Background="#FDD716" Content="Inloggen" Foreground="Black" HorizontalAlignment="Stretch" CornerRadius="5"/>
+                        <Button Background="#FDD716" Content="Log-In" Click="LogIn_Click" Foreground="Black" HorizontalAlignment="Stretch" CornerRadius="5"/>
                     </Grid>
                 </StackPanel>
             </Border>
