@@ -8,11 +8,40 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d">
 
-    <!--
-        This is the main content area of your application.
-        Add your UI elements here — for example, controls, layouts, and data-bound views.
-        Use 'dotnet new winui-page' to create additional pages and navigate to them via
-        the Frame in MainWindow (RootFrame).
-    -->
-    <Grid />
+    <Grid HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Background="#F7F7F7">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="5*"/>
+            <ColumnDefinition Width="5*"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Column="0" Padding="50" Height="auto" Width="auto">
+            <Grid>
+                <Border Height="40" Width="40" Background="#659DF2" HorizontalAlignment="Left" CornerRadius="100"/>
+                <TextBlock Foreground="Black" FontSize="15" Text="Barroc Intens" FontWeight="SemiBold" Margin="50 0 0 0" VerticalAlignment="Center"/>
+            </Grid>
+            <Grid>
+                <StackPanel HorizontalAlignment="Left" Spacing="75">
+                    <TextBlock Text="Werk slimmer samen." FontWeight="SemiBold" FontSize="50" Foreground="Black" Margin="0 50 0 0" TextWrapping="WrapWholeWords"/>
+                    <Image Source="/Assets/Logo1_groot.png" HorizontalAlignment="Center" VerticalAlignment="Center" Stretch="Uniform"/>
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+        <StackPanel Grid.Column="1" Height="auto" Width="auto" Background="White" CornerRadius="40 0 0 40" Padding="100">
+            <Border BorderThickness="3" BorderBrush="#F7F7F7" Width="auto" VerticalAlignment="Center" HorizontalAlignment="Stretch" CornerRadius="10" Padding="30 100 30 100">
+                <StackPanel Spacing="20" Width="auto">
+                    <TextBlock FontWeight="SemiBold" FontSize="30" Foreground="Black" Text="Inloggen"/>
+                    <StackPanel Spacing="5">
+                        <TextBlock Text="E-mailadres" FontWeight="SemiBold" FontSize="15" Foreground="Black"/>
+                        <TextBox BorderBrush="Gray" BorderThickness="2"/>
+                    </StackPanel>
+                    <StackPanel Spacing="5">
+                        <TextBlock Text="Wachtwoord" FontWeight="SemiBold" FontSize="15" Foreground="Black"/>
+                        <TextBox BorderBrush="Gray" BorderThickness="2"/>
+                    </StackPanel>
+                    <Grid>
+                        <Button Background="#FDD716" Content="Inloggen" Foreground="Black" HorizontalAlignment="Stretch" CornerRadius="5"/>
+                    </Grid>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </Grid>
 </Page>
